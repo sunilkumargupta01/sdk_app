@@ -1,0 +1,17 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* background: rgb(226, 80, 12); */
+}
+body{
+  background: rgb(231, 240, 240);
+}
+.layout{
+  display: flex;
+  flex-direction: row;
+}
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
